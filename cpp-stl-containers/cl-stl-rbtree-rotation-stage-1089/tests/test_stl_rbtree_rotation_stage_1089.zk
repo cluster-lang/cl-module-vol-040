@@ -1,0 +1,10 @@
+// cl-stl-rbtree-rotation-stage-1089: Test Suite
+import "../crb_1089.zk"
+
+fn test_run():
+    res := rb_node_weight_1089(3, 2, 1)
+    if res != 3 + 1089: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-stl-rbtree-rotation-stage-1089!")

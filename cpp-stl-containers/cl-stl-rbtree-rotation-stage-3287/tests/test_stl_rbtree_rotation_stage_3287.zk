@@ -1,0 +1,10 @@
+// cl-stl-rbtree-rotation-stage-3287: Test Suite
+import "../crb_3287.zk"
+
+fn test_run():
+    res := rb_node_weight_3287(3, 2, 1)
+    if res != 3 + 3287: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-stl-rbtree-rotation-stage-3287!")

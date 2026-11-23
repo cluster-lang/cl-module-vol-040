@@ -1,0 +1,10 @@
+// cl-stl-rbtree-rotation-stage-1807: Test Suite
+import "../crb_1807.zk"
+
+fn test_run():
+    res := rb_node_weight_1807(3, 2, 1)
+    if res != 3 + 1807: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-stl-rbtree-rotation-stage-1807!")

@@ -1,0 +1,10 @@
+// cl-stl-rbtree-rotation-stage-2526: Test Suite
+import "../crb_2526.zk"
+
+fn test_run():
+    res := rb_node_weight_2526(3, 2, 1)
+    if res != 3 + 2526: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-stl-rbtree-rotation-stage-2526!")

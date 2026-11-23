@@ -1,0 +1,10 @@
+// cl-stl-rbtree-rotation-stage-1994: Test Suite
+import "../crb_1994.zk"
+
+fn test_run():
+    res := rb_node_weight_1994(3, 2, 1)
+    if res != 3 + 1994: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-stl-rbtree-rotation-stage-1994!")
